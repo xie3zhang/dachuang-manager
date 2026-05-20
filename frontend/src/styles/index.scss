@@ -1,0 +1,43 @@
+@use './tokens.scss';
+@use './element-overrides.scss';
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--ui-font-family);
+  color: var(--ui-text-primary);
+  background: var(--ui-bg-page);
+  font-size: var(--ui-font-size-base);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+.page-container {
+  padding: var(--ui-space-24);
+}
+
+.module-title {
+  font-size: var(--ui-font-size-h3);
+  font-weight: 600;
+  color: var(--ui-text-primary);
+}
+
+.text-secondary {
+  color: var(--ui-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--ui-text-tertiary);
+}

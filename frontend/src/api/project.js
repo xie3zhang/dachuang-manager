@@ -1,0 +1,11 @@
+import http from '@/api/http';
+export const createProjectApplyApi = (payload) => http.post('/api/student/project/apply', payload);
+export const updateProjectApplyApi = (projectId, payload) => http.put(`/api/student/project/${projectId}`, payload);
+export const studentProjectDetailApi = (projectId) => http.get(`/api/student/project/${projectId}`);
+export const studentProjectPageApi = (params) => http.get('/api/student/project/page', { params });
+export const adminProjectPageApi = (params) => http.get('/api/admin/project/page', { params });
+export const adminProjectDetailApi = (projectId) => http.get(`/api/admin/project/${projectId}`);
+export const adminProjectStatusApi = (projectId, payload) => http.put(`/api/admin/project/${projectId}/status`, payload);
+export const adminProjectAssignExpertApi = (projectId, payload) => http.put(`/api/admin/project/${projectId}/assign-expert`, payload);
+export const studentProjectExportWordApi = (projectId) => http.get(`/api/student/project/${projectId}/export-word`, { responseType: 'blob' });
+export const adminProjectExportWordApi = (projectId) => http.get(`/api/admin/project/${projectId}/export-word`, { responseType: 'blob' });

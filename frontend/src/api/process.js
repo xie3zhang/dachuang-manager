@@ -1,0 +1,16 @@
+import http from '@/api/http';
+export const studentProjectOptionsApi = () => http.get('/api/student/project/options');
+export const teacherProjectOptionsApi = () => http.get('/api/teacher/project/options');
+export const submitStudentProgressApi = (payload) => http.post('/api/student/progress', payload);
+export const pageStudentProgressApi = (params) => http.get('/api/student/progress/page', { params });
+export const submitStudentChangeApi = (payload) => http.post('/api/student/change', payload);
+export const pageStudentChangeApi = (params) => http.get('/api/student/change/page', { params });
+export const submitStudentTaskBookApi = (payload) => http.post('/api/student/task-book', payload);
+export const pageStudentTaskBookApi = (params) => http.get('/api/student/task-book/page', { params });
+export const pageTeacherReviewApi = (params) => http.get('/api/teacher/review/page', { params });
+export const teacherReviewDetailApi = (params) => http.get('/api/teacher/review/detail', { params });
+export const submitTeacherReviewApi = (payload) => http.post('/api/teacher/review', payload);
+export const submitGuidanceLogApi = (payload) => http.post('/api/teacher/guidance-log', payload);
+export const pageGuidanceLogApi = (params) => http.get('/api/teacher/guidance-log/page', { params });
+export const pageMessageApi = (params) => http.get('/api/message/page', { params });
+export const readMessageApi = (id) => http.put(`/api/message/${id}/read`);

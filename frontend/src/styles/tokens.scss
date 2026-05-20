@@ -1,0 +1,45 @@
+:root {
+  // Brand colors
+  --ui-color-primary: #1677ff;
+  --ui-color-success: #52c41a;
+  --ui-color-warning: #faad14;
+  --ui-color-danger: #ff4d4f;
+  --ui-color-info: #2f54eb;
+
+  // Neutral colors
+  --ui-bg-page: #f5f7fa;
+  --ui-bg-card: #ffffff;
+  --ui-bg-soft: #f2f3f5;
+  --ui-bg-selected: #e8f3ff;
+  --ui-text-primary: #1f2329;
+  --ui-text-secondary: #4e5969;
+  --ui-text-tertiary: #86909c;
+  --ui-border-color: #e5e6eb;
+
+  // Layout
+  --ui-sidebar-bg: #0f172a;
+  --ui-sidebar-hover-bg: #16233d;
+  --ui-sidebar-text: #d0d5dd;
+  --ui-sidebar-active-text: #ffffff;
+
+  // Typography
+  --ui-font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --ui-font-size-h1: 20px;
+  --ui-font-size-h2: 18px;
+  --ui-font-size-h3: 16px;
+  --ui-font-size-base: 14px;
+  --ui-font-size-sm: 12px;
+
+  // Spacing
+  --ui-space-8: 8px;
+  --ui-space-12: 12px;
+  --ui-space-16: 16px;
+  --ui-space-20: 20px;
+  --ui-space-24: 24px;
+
+  // Radius / shadow
+  --ui-radius-base: 8px;
+  --ui-radius-lg: 12px;
+  --ui-shadow-card: 0 2px 8px rgba(31, 35, 41, 0.08);
+  --ui-shadow-hover: 0 6px 16px rgba(31, 35, 41, 0.12);
+}

@@ -1,0 +1,70 @@
+:root {
+  // Element Plus theme mapping
+  --el-color-primary: var(--ui-color-primary);
+  --el-color-success: var(--ui-color-success);
+  --el-color-warning: var(--ui-color-warning);
+  --el-color-danger: var(--ui-color-danger);
+  --el-color-info: var(--ui-color-info);
+
+  --el-text-color-primary: var(--ui-text-primary);
+  --el-text-color-regular: var(--ui-text-secondary);
+  --el-text-color-secondary: var(--ui-text-tertiary);
+  --el-border-color: var(--ui-border-color);
+  --el-border-color-light: var(--ui-border-color);
+  --el-bg-color-page: var(--ui-bg-page);
+  --el-bg-color: var(--ui-bg-card);
+
+  --el-font-family: var(--ui-font-family);
+  --el-font-size-base: var(--ui-font-size-base);
+  --el-border-radius-base: var(--ui-radius-base);
+  --el-border-radius-round: var(--ui-radius-base);
+}
+
+.el-card {
+  border: 1px solid var(--ui-border-color);
+  border-radius: var(--ui-radius-base);
+  box-shadow: var(--ui-shadow-card);
+}
+
+.el-card__header {
+  padding: var(--ui-space-16) var(--ui-space-20);
+}
+
+.el-card__body {
+  padding: var(--ui-space-20);
+}
+
+.el-table {
+  --el-table-header-bg-color: var(--ui-bg-soft);
+  --el-table-border-color: var(--ui-border-color);
+  border-radius: var(--ui-radius-base);
+  overflow: hidden;
+}
+
+.el-form-item {
+  margin-bottom: var(--ui-space-16);
+}
+
+.el-button {
+  border-radius: var(--ui-radius-base);
+}
+
+.el-dialog {
+  border-radius: var(--ui-radius-lg);
+}
+
+.el-dialog__header {
+  padding: var(--ui-space-20) var(--ui-space-24) var(--ui-space-12);
+}
+
+.el-dialog__body {
+  padding: 0 var(--ui-space-24) var(--ui-space-20);
+}
+
+.el-dialog__footer {
+  padding: var(--ui-space-12) var(--ui-space-24) var(--ui-space-20);
+}
+
+.el-empty__description p {
+  color: var(--ui-text-tertiary);
+}
